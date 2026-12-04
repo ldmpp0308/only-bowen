@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-24T10:42:22.700Z",
+  "updatedAt": "2026-12-04T11:56:47.773Z",
   "templates": [
     {
       "id": "comment-0001",
@@ -10366,6 +10366,240 @@
       "category": "通用",
       "tags": [],
       "text": "下一支百万，我们等着",
+      "enabled": true,
+      "purpose": "danmuku",
+      "weight": 3
+    },
+    {
+      "id": "danmuku-0192",
+      "category": "通用",
+      "tags": [],
+      "text": "杨博文的舞台值得更多人看见",
+      "enabled": true,
+      "purpose": "danmuku",
+      "weight": 3
+    },
+    {
+      "id": "danmuku-0193",
+      "category": "通用",
+      "tags": [],
+      "text": "喜欢杨博文就把这份喜欢传递出去吧",
+      "enabled": true,
+      "purpose": "danmuku",
+      "weight": 3
+    },
+    {
+      "id": "danmuku-0194",
+      "category": "通用",
+      "tags": [],
+      "text": "每一次播放都是一次认真欣赏",
+      "enabled": true,
+      "purpose": "danmuku",
+      "weight": 3
+    },
+    {
+      "id": "danmuku-0195",
+      "category": "通用",
+      "tags": [],
+      "text": "让更多人通过这支视频认识杨博文",
+      "enabled": true,
+      "purpose": "danmuku",
+      "weight": 3
+    },
+    {
+      "id": "danmuku-0196",
+      "category": "通用",
+      "tags": [],
+      "text": "好作品值得被反复发现",
+      "enabled": true,
+      "purpose": "danmuku",
+      "weight": 3
+    },
+    {
+      "id": "danmuku-0197",
+      "category": "通用",
+      "tags": [],
+      "text": "喜欢就多看几遍，让精彩继续被看见",
+      "enabled": true,
+      "purpose": "danmuku",
+      "weight": 3
+    },
+    {
+      "id": "danmuku-0198",
+      "category": "通用",
+      "tags": [],
+      "text": "一起把这份热爱传递得更远",
+      "enabled": true,
+      "purpose": "danmuku",
+      "weight": 3
+    },
+    {
+      "id": "danmuku-0199",
+      "category": "通用",
+      "tags": [],
+      "text": "杨博文的每一个精彩舞台都被记录",
+      "enabled": true,
+      "purpose": "danmuku",
+      "weight": 3
+    },
+    {
+      "id": "danmuku-0200",
+      "category": "通用",
+      "tags": [],
+      "text": "每一份认真支持都很珍贵",
+      "enabled": true,
+      "purpose": "danmuku",
+      "weight": 3
+    },
+    {
+      "id": "danmuku-0201",
+      "category": "通用",
+      "tags": [],
+      "text": "希望这支视频能遇见更多喜欢舞蹈的人",
+      "enabled": true,
+      "purpose": "danmuku",
+      "weight": 3
+    },
+    {
+      "id": "danmuku-0202",
+      "category": "通用",
+      "tags": [],
+      "text": "好的表演值得更多掌声。",
+      "enabled": true,
+      "purpose": "danmuku",
+      "weight": 3
+    },
+    {
+      "id": "danmuku-0203",
+      "category": "通用",
+      "tags": [],
+      "text": "一起为杨博文的舞台留下更多记录",
+      "enabled": true,
+      "purpose": "danmuku",
+      "weight": 3
+    },
+    {
+      "id": "danmuku-0204",
+      "category": "通用",
+      "tags": [],
+      "text": "让更多人看见杨博文的舞蹈实力",
+      "enabled": true,
+      "purpose": "danmuku",
+      "weight": 3
+    },
+    {
+      "id": "danmuku-0205",
+      "category": "通用",
+      "tags": [],
+      "text": "每一次分享都是一次美好的传递",
+      "enabled": true,
+      "purpose": "danmuku",
+      "weight": 3
+    },
+    {
+      "id": "danmuku-0206",
+      "category": "通用",
+      "tags": [],
+      "text": "喜欢就认真欣赏，喜欢就大胆表达，杨博文啊啊啊啊啊啊",
+      "enabled": true,
+      "purpose": "danmuku",
+      "weight": 3
+    },
+    {
+      "id": "danmuku-0207",
+      "category": "通用",
+      "tags": [],
+      "text": "愿每一支杨博文的直拍都有好成绩",
+      "enabled": true,
+      "purpose": "danmuku",
+      "weight": 3
+    },
+    {
+      "id": "danmuku-0208",
+      "category": "通用",
+      "tags": [],
+      "text": "杨博文，下一站更高处，我们一起到达！",
+      "enabled": true,
+      "purpose": "danmuku",
+      "weight": 3
+    },
+    {
+      "id": "danmuku-0209",
+      "category": "通用",
+      "tags": [],
+      "text": "一起为小羊创造更多美好的记录",
+      "enabled": true,
+      "purpose": "danmuku",
+      "weight": 3
+    },
+    {
+      "id": "danmuku-0210",
+      "category": "通用",
+      "tags": [],
+      "text": "杨博文的舞台值得一次又一次回味。",
+      "enabled": true,
+      "purpose": "danmuku",
+      "weight": 3
+    },
+    {
+      "id": "danmuku-0211",
+      "category": "通用",
+      "tags": [],
+      "text": "今天也来给小羊的视频增加一份支持",
+      "enabled": true,
+      "purpose": "danmuku",
+      "weight": 3
+    },
+    {
+      "id": "danmuku-0212",
+      "category": "通用",
+      "tags": [],
+      "text": "希望更多人发现杨博文这位宝藏舞者",
+      "enabled": true,
+      "purpose": "danmuku",
+      "weight": 3
+    },
+    {
+      "id": "danmuku-0213",
+      "category": "通用",
+      "tags": [],
+      "text": "每一份真实的喜欢都很有力量",
+      "enabled": true,
+      "purpose": "danmuku",
+      "weight": 3
+    },
+    {
+      "id": "danmuku-0214",
+      "category": "通用",
+      "tags": [],
+      "text": "支持小羊的舞台",
+      "enabled": true,
+      "purpose": "danmuku",
+      "weight": 3
+    },
+    {
+      "id": "danmuku-0215",
+      "category": "通用",
+      "tags": [],
+      "text": "一起见证杨博文更多新的纪录",
+      "enabled": true,
+      "purpose": "danmuku",
+      "weight": 3
+    },
+    {
+      "id": "danmuku-0216",
+      "category": "通用",
+      "tags": [],
+      "text": "从一支直拍开始，认识越来越好的杨博文",
+      "enabled": true,
+      "purpose": "danmuku",
+      "weight": 3
+    },
+    {
+      "id": "danmuku-0217",
+      "category": "通用",
+      "tags": [],
+      "text": "愿小羊的努力和实力被更多人看见",
       "enabled": true,
       "purpose": "danmuku",
       "weight": 3
